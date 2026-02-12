@@ -5,24 +5,24 @@ The Task Manager page is made from the Daily Care Task Management big user story
 The page was designed to be minimal, clean, simple and have a low learning curve for users to operate.
 ![Task Manager ITR1](https://github.com/user-attachments/assets/44045cf1-a7a9-4d6c-bc48-8c06b642d951)
 
-# User Story Supported
+## User Story Supported
 
 - As a caregiver, I want to see a list of today’s tasks so that I know what needs to be done.
 - As a caregiver, I want to mark a task as complete so that other caregivers know it is done.
 
-# Features Implemented in Iteration 1
+## Features Implemented in Iteration 1
 
 - Task form which allows the user to add a new task along with some details
 - Task list which displays all tasks made
 - Mark a task as complete which has a visual state change, crossing out the task
 
-# Design Decisions
+## Design Decisions
 
-## 1. Overall Page Design
+### 1. Overall Page Design
 
 As of iteration 1, the overall design of the page is kept simple as functionality was prioritized during development.
 
-## 2. Task Card
+### 2. Task Card
 
 Tasks card that displays all relevant details, crossed out when marked as done.
 
@@ -31,7 +31,7 @@ Tasks card that displays all relevant details, crossed out when marked as done.
 - Task title and description are kept on the left side while the time (when a task is supposed to be done) and category on the right side.
 - To properly indicate that a task has been completed, we decided to have a visual change to the task once marked as complete.
 
-## 3. Big Task Form
+### 3. Big Task Form
 
 Task form that allows the user to add a new task with details.
 
@@ -39,20 +39,20 @@ Task form that allows the user to add a new task with details.
 - Since this page is subject to change in the future, the form was made to dynamically resize itself based on the area available to it.
 - The user may want to add a task that may not be there to the list, so a form was created to add as many as needed.
 
-# Technical Implementation
+## Technical Implementation
 
-## Language and FrameWorks used:
+### Language and FrameWorks used:
 - Built using [React.js](http://react.js/) 
 
-## Page:
+### Page:
 - TaskManager.tsx uses react hooks such as: useState and useEffect; to update the list, mark tasks as done and save tasks locally when created.
 
-## Components used:
+### Components used:
 - TaskCard.tsx, which is used to display task information
 - TaskForm.tsx, which is responsible for rendering a form that allows users to create tasks
 - TaskList.tsx, which is a reusable component that displays a list of items (TaskCards in this case)
 
-# Planned Improvements (Iteration 2)
+## Planned Improvements (Iteration 2)
 
 - Improved UI
 - Add filtering based on task category
