@@ -1,11 +1,12 @@
-<img width="2940" height="1612" alt="image" src="https://github.com/user-attachments/assets/61eeff7c-cac4-44d4-a7af-7b46624369ee" />
-
 # Overview
 
 The Dashboard serves as the central hub of the CareLink application.
 It provides caregivers with a high-level overview of patient information, care activity, and navigation to other core modules of the system.
 
 This version is UI-only and uses mock data. No backend or persistent storage is connected in Iteration 1.
+
+<img width="1281" height="893" alt="image" src="https://github.com/user-attachments/assets/bae21319-9555-4cfd-afe4-d0ec535114ae" />
+<img width="1291" height="827" alt="image" src="https://github.com/user-attachments/assets/60ff1423-a479-4862-a737-636381f251b6" />
 
 ## Features Implemented
 
