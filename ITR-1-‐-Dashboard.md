@@ -9,18 +9,18 @@ This version is UI-only and uses mock data. No backend or persistent storage is 
 
 ## Features Implemented
 
-1. Page Header
+### 1. Page Header
 - Application title: CareLink
 - Subtitle: Home Care Dashboard
 - Displays caregiver name and role
 
-2. Patient Information Banner
+### 2. Patient Information Banner
 - Patient name
 - Relationship and age
 - Medical conditions (visual badges)
 - Emergency contact information
 
-3. Statistics Cards
+### 3. Statistics Cards
 - Today’s Tasks
 - Medications
 - Next Appointment
@@ -29,14 +29,14 @@ This version is UI-only and uses mock data. No backend or persistent storage is 
 Each card displays summary data using mock values.
 Certain cards are clickable and route to their respective pages.
 
-4. Quick Actions
+### 4. Quick Actions
 
 Provides shortcut navigation to:
 - Task Manager
 - Medication Tracker
 - Patient Profile
 
-5. Recent Activity Section
+### 5. Recent Activity Section
 
 Displays mock recent actions:
 - Completed tasks
@@ -44,7 +44,7 @@ Displays mock recent actions:
 - Appointments
 - Care notes
 
-6. Today’s Plan
+### 6. Today’s Plan
 
 Includes:
 - Medication schedule (checkbox UI)
@@ -55,13 +55,13 @@ These elements are static in Iteration 1.
 
 - Routing is handled using React Router.
 
-Clickable routes include:
+### Clickable routes include:
 - /task-manager
 - /medication-tracker
 - /notes
 - /patient-profile
 
-Technical Stack
+## Technical Stack
 - React (Vite)
 - TypeScript
 - Bootstrap (styling)
@@ -72,13 +72,13 @@ Technical Stack
 
 Unit tests were created using Vitest.
 
-Test coverage includes:
+### Test coverage includes:
 - Rendering of main title
 - Rendering of subtitle
 - Rendering of Quick Actions section
 - Rendering of Today’s Med Schedule section
 
-Future Improvements (Iteration 2)
+## Future Improvements (Iteration 2)
 - Connect dashboard to shared state
 - Replace mock data with backend data
 - Add real-time updates
