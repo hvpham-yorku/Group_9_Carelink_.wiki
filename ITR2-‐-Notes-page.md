@@ -9,7 +9,9 @@ The Notes page is built from Shift Handoff & Care Communication Big user story. 
 The design is intentionally minimal and easy to learn, prioritizing fast entry, quick review, and strong visibility of what happened and when.
 
 CareLink itself is designed as a lightweight coordination system for home-care environments where multiple caregivers collaborate around a shared patient workspace and need reliable shift communication.
+
 ***
+
 ## User Stories Supported:
 
 From Big User Story 3: Care Communication
@@ -17,6 +19,7 @@ From Big User Story 3: Care Communication
 * As a caregiver, I want notes to be time-stamped so that events are clear.
 
 ***
+
 ## Features Implemented in Iteration 1:
 
 * Create notes (title & content) using the editor and Save button
@@ -96,15 +99,6 @@ Language & Frameworks Used
 * useMemo for efficient selection and timeline grouping
 * useRef for managing the “Saved” flash timer without re-render issues
 
-## Data Model:
-
-A note is represented by:
-* id (generated locally or by backend)
-* title
-* content
-* tag
-* updatedAt (timestamp used for sorting + grouping)
-
 Persistence:
 
 Iteration 1 used:
@@ -123,7 +117,7 @@ Sorting + Grouping Logic
 
 ***
 
-## Major Source Files
+# Major Source Files
 
 Page
 * src/pages/Notes.tsx
@@ -191,7 +185,7 @@ src/types/Note.ts
 
 ***
 
-## Issues Not Fully Resolved in Iteration 2:
+# Issues Not Fully Resolved in Iteration 2:
 
 Several planned improvements were not completed during this iteration due to time constraints and the focus on database integration:
 
@@ -202,7 +196,7 @@ These limitations do not prevent basic note creation and viewing but will be add
 
 ***
 
-## Planned Improvements for Iteration 3
+# Planned Improvements for Iteration 3
 
 Iteration 3 will focus on expanding functionality and improving UI features after the backend foundation established in Iteration 2.
 
