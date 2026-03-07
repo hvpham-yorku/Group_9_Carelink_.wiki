@@ -18,26 +18,26 @@ As a caregiver, I want to view a patient's profile and personal information to e
 
 ## Design Decisions
 
-1. Patient Context Integration
+### 1. Patient Context Integration
 The patient profile page was connected to the patient context system.
 
-Reasoning
+### Reasoning
 Ensures the correct patient information loads automatically
 Allows caregivers to switch patients without reloading the page
 Improves usability when managing multiple patients
 
-2. Structured Patient Information Layout
+### 2. Structured Patient Information Layout
 Patient information is organized into clear sections.
 
-Reasoning
+### Reasoning
 Makes information easier to scan quickly
 Reduces clutter on the page
 Improves readability for caregivers during busy care shifts
 
-3. Handling Missing Features
+### 3. Handling Missing Features
 Sections that are not yet implemented display “Not Available”.
 
-Reasoning
+### Reasoning
 Prevents confusion from unfinished placeholders
 Maintains transparency about available system functionality
 Ensures the interface remains consistent and professional
