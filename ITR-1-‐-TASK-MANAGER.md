@@ -3,18 +3,19 @@
 The Task Manager page is made from the Daily Care Task Management big user story. Its functionality is to provide required care that is tracked and completed throughout the day, on time, by the right person. This page provides a list of all daily tasks that are to be completed and helps organize and track tasks in a way so that tasks are not mistakenly repeated.  
 
 The page was designed to be minimal, clean, simple and have a low learning curve for users to operate.
-![Task Manager ITR1](https://github.com/user-attachments/assets/44045cf1-a7a9-4d6c-bc48-8c06b642d951)
+
 
 ## User Story Supported
 
 - As a caregiver, I want to see a list of today’s tasks so that I know what needs to be done.
 - As a caregiver, I want to mark a task as complete so that other caregivers know it is done.
 
-## Features Implemented in Iteration 1
+## Features Implemented in Iteration 2
 
-- Task form which allows the user to add a new task along with some details
-- Task list which displays all tasks made
-- Mark a task as complete which has a visual state change, crossing out the task
+You can now:
+- Edit existing tasks
+- Delete existing tasks
+- Tasks now record time taken upon completion and who completed it
 
 ## Design Decisions
 
