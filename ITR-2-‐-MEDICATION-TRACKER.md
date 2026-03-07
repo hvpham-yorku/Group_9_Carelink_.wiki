@@ -46,6 +46,9 @@ This supports quick scanning and reduces cognitive load for caregivers.
 * Conditional rendering used for visual state changes
 * Sidebar implemented as a reusable component
 
+## Features Implemented in Iteration 2
+* No new features implemented in ITR2. Page will be updated in ITR3
+
 ## Planned Improvements (Iteration 2 & 3)
 
 * Replace hardcoded data with customizable feature
