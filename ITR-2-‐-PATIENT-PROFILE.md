@@ -6,7 +6,7 @@ The page is designed to be clear and organized so caregivers can easily locate p
 ## User Story Supported
 As a caregiver, I want to view a patient's profile and personal information to easily access the details needed to provide care.
 
-## Features Implemented in Iteration 1
+## Features Implemented in Iteration 2
 
 * Displays selected patient information
 * Patient profile information loads dynamically based on the selected patient
