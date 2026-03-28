@@ -22,17 +22,11 @@ The goal for iteration 3 was to improve the UI, which was achieved.
 
 Reason: Those are there to provide useful information about the team's tasks.
 
-<img width="1297" height="172" alt="image" src="https://github.com/user-attachments/assets/476ce44e-a069-4bab-a13e-d6be27eaf6fc" />
-
-
 2. Task Card UI
 
 The task card UI has been reworked to provide a more cleaner modern look
 
 Reason: This was reworked to provide UI consistency throughout the website as the old version of the task card looked out of place.
-
-<img width="1256" height="346" alt="image" src="https://github.com/user-attachments/assets/0eaf10d6-a293-45bd-b20c-e6743b70512e" />
-
 
 Cut Design features:
 
