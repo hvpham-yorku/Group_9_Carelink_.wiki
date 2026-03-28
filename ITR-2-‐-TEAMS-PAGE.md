@@ -2,57 +2,50 @@
 
 The Teams page is made from the Oversight, Visibility and Boundaries big user story. Its functionality is to provide required information about which caregivers are on the team and what patients are on the team.
 
-<img width="1000" height="500" alt="image" src="https://github.com/user-attachments/assets/c3bf186f-e2df-4ab0-9974-0cbc90009fb3" />
+The goal for iteration 3 was to add the feature to switch between multiple teams and improve UI.
 
-## Features Implemented in Iteration 2
+## Features Implemented in Iteration 3
 
-- Join a Team by entering the team code
-- Team Members list
-- Patients list
-- Add a Patient to the team
+- Ability to switch between team (incase the user is apart of more than 1 team).
+- Edit Team Details (Primary Caregivers only)
+- Improved UI 
 
 ## Design Decisions
 
-### 1. Overall Page Design
+1. Overall Page
 
-As of iteration 2, the overall design of the page is kept simple as functionality was prioritized during development.
+The entire page UI was redesigned.
 
-### 2. Member Lists
+Reason: To provide UI consistency throughout the website, before the teams page would look out of place compared to the other pages in the website.
 
-Team Members and Patients list were added to display caregivers and patients currently in a team
+2. Stat Cards
 
-### Reasoning:
-- It is important to show how is on a team, for better communication
+4 Stat Cards that can be found at the beginning of the page, displaying: Amount of Team Members and Patients, User Role and Team Join code.
 
-### 3. Join A Team
+Reason: Before it was made clear that finding this information was tedious for the user, so the cards were added for ease of use.
 
-This section is designed to allow a caregiver to join any team, so long as they have the code for the team
+3. Teams List and Patients List
 
-### Reasoning:
-- In order for caregivers to coordinate and work together on patients, a team system was developed
+Teams and Patient list both were redesigned, to display important team information.
 
-### 4. Add Patient
+Reason: Keep consistency throughout the website
 
-This section is designed to allow a caregiver to create a patient profile and add them to the team.
+4. Edit Team Details
 
-### Reasoning:
-- Caregivers will need to look after patients, which is one of the core functionalities for this website
+We noticed while developing the teams page that the user should have the ability to edit their team, so a modal containing options to edit: Team name, roles, remove member and add tags was made.
+
+Reason: The editing options made the page even longer, so the editing part was turned into a button that displays a modal with all the options when clicked.
 
 ## Technical Implementation
 
 ### Language and FrameWorks used:
-- Built using [React.js](http://react.js/) 
-
-### Page:
-- Teams.tsx is now connected to a database which dynamically displays the information on that specific team
+* React + Typescript
+   * Bootstrap (layout + styling)
+* Lucide React (icons)
 
 ### Components used:
-- JoinTeam.tsx
-- PatientForm.tsx
-- PatientList.tsx 
-- TeamList.tsx
-
-## Planned Improvements (Iteration 3)
-
-- Improved UI
-- Ability to switch teams
+* JoinTeam.tsx
+* PatientForm.tsx
+* PatientList.tsx 
+* TeamList.tsx
+* EditTeam.tsx
