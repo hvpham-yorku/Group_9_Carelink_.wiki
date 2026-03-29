@@ -1,10 +1,13 @@
 The Notes page is part of the Shift Handoff & Care Communication big user story and serves as a lightweight communication system between caregivers working rotating shifts.
 
+<img width="1100" height="600" alt="image" src="https://github.com/user-attachments/assets/d19d836c-c643-4e2b-9b6f-7118d35d6627" />
+
 Iteration 3 focused on finalizing the feature set, improving usability, and enhancing UI clarity, building on the backend integration completed in Iteration 2.
 
 The goal of this iteration was to transform the Notes page from a basic logging system into a more structured, interactive, and visually guided care communication tool.
 
 The system now better supports:
+
 	* Prioritization of important information (urgent notes)
 	* Faster navigation through notes
 	* Improved visibility of daily activity
@@ -17,6 +20,7 @@ CareLink continues to function as a collaborative caregiving platform, where mul
 ## User Stories Supported
 
 From Big User Story 3: Care Communication
+
 	As a caregiver, I want to write notes so the next caregiver has context
 	As a caregiver, I want notes to be time-stamped
 	As a caregiver, I want to quickly identify important (urgent) notes
@@ -29,6 +33,7 @@ From Big User Story 3: Care Communication
 1. Stats Dashboard (New)
 
 Two key summary cards were introduced:
+
 Today’s Notes: Displays number of notes created today, Clicking filters timeline to today’s notes
 Urgent Notes: Displays number of urgent notes, Clicking prioritizes urgent notes at the top of the timeline
 
@@ -38,6 +43,7 @@ This provides quick situational awareness without scanning the full timeline.
 2. Urgent Notes System 
 
 A new isUrgent property was introduced.
+
 	* Notes can be marked as urgent (UI-level support implemented)
 	* Urgent notes are:
 	* Prioritized at the top when toggled
@@ -47,6 +53,7 @@ A new isUrgent property was introduced.
 3. Search & Time Filtering (New)
 
 Added:
+
 	* Search bar
 	* Filters notes by title, content, category, or caregiver name
 	* Time filter dropdown
@@ -60,10 +67,12 @@ This significantly improves usability when the number of notes grows.
 4. Side-by-Side Editor Layout (Major UX Upgrade)
 
 Instead of a modal popup:
+
 	 Timeline shifts to the left
 	 Editor opens on the right
 
 Benefits:Users can read existing notes while writing
+
 	 No context switching
 	 Matches real-world “logbook” behavior
 
@@ -74,6 +83,7 @@ When editor closes Layout returns to full-width timeline
 5. Improved Visual Design
 
 Several UI improvements were introduced:
+
 	* Soft color palette (green/blue tones)
 	* Highlighted search + filter inputs
 	* Enhanced spacing and readability
@@ -89,11 +99,14 @@ The design now aligns more closely with the Figma vision while remaining simple 
 1. Urgent Notes as a Priority System
 
 Instead of filtering out non-urgent notes:
+
 	* Urgent notes are sorted to the top
 	* Other notes remain visible
 
-Reasons: Caregivers still need full context
-	 Avoids hiding potentially important information
+Reasons: 
+
+Caregivers still need full context
+Avoids hiding potentially important information
 
 
 2. No Multiple Tags 
@@ -155,14 +168,16 @@ Dynamic layout:
 
 
 ### Existing Components (Updated)
+
+    * Supports urgent highlighting (UI logic)
 	* NewNoteContainer.tsx
 	* Converted from modal → side panel editor
 	* NoteForm.tsx
 	* Supports urgent flag (UI-ready)
 	* NoteItem.tsx
-        * Supports urgent highlighting (UI logic)
 	* CareTimelineContainer.tsx
 	* Works with sorted/filtered notes
+
 
 ## Packages / Dependencies
 	* react
