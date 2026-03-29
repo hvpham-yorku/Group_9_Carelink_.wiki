@@ -1,17 +1,23 @@
 ## Overview
-The Login Page falls under the Oversight, Visibility & Boundaries big user story. It's function is to provide security for each patient's information. This ensures accountability and prevents hackers from gaining access to any patient's personal information.
+The Login Page falls under the Boundaries big user story. It's function is to provide security for each patient's information. This ensures accountability and prevents hackers from gaining access to any patient's personal information.
 
-For iteration 1, the page is designed to be simple, clear and minimal.
+For iteration 1, their were new features added to the Login page.
 
-## User Story Supported
-* Oversight, Visibility & Boundaries
+## Big User Story Supported
+* Boundaries
 > * As a user I want to be able to keep my account secure by logging in to my account with a username and password
 
+## Small User Stories Supported
+> * As a user I want to be able to see the password I typed or hide it so that it's not visible.
+> * As a user I want an option to sign in, in case I forget my password.
+> * As a user I want to see when Caps Lock is on when I am typing the password.
+> * As a user I want to see a loading bar when the next page is loading after I click the "Login" button.
+
 ## Features Implemented in Iteration 1
-* User can type in their username
-* User can type in their password
-* User can click on the "Login" button
-* Once the "Login" button is clicked, the page navigates to the main dashboard.
+* Show password feature
+* Forgot password link
+* Caps Lock detection
+* Once the "Login" button is clicked, their is a loading bar
 
 ## Design Decisions
 
@@ -30,19 +36,14 @@ For iteration 1, the page is designed to be simple, clear and minimal.
 ## Technical Implementation
 
 ### Language and FrameWorks used:
-* Built using React.js
-* Formatting and design uses Bootstrap
+* TypeScript (Language)
+* React.js (Framework)
+* Bootstrap (Formatting and Design)
+* Vitest (Tests)
+* Supabase (Database)
 
 ### Components Used
 * LoginText.tsx, which is the heading at the top of the page directing users to login to the website
 * LoginTextBox.tsx, which is the reusable textbox component of the Login Page
 * Button.tsx, which is a reusable button component used as the "Login" button which directs users to the main Dashboard of the website
 * Login.tsx, which is the main Login page component
-
-## Planned Improvements (Iteration 2 & 3)
-* Improved UI
-* User accounts
-* Show password feature
-* Loading bar
-* Forgot password link
-* Limits on number of sign in attempts
