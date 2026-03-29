@@ -1,6 +1,6 @@
 The Notes page is part of the Shift Handoff & Care Communication big user story and serves as a lightweight communication system between caregivers working rotating shifts.
 
-<img width="1100" height="600" alt="image" src="https://github.com/user-attachments/assets/d19d836c-c643-4e2b-9b6f-7118d35d6627" />
+<img width="1000" height="500" alt="image" src="https://github.com/user-attachments/assets/d19d836c-c643-4e2b-9b6f-7118d35d6627" />
 
 Iteration 3 focused on finalizing the feature set, improving usability, and enhancing UI clarity, building on the backend integration completed in Iteration 2.
 
