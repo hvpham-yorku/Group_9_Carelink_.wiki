@@ -1,7 +1,7 @@
 ## Overview
 The Login Page falls under the Boundaries big user story. It's function is to provide security for each patient's information. This ensures accountability and prevents hackers from gaining access to any patient's personal information.
 
-For iteration 1, their were new features added to the Login page.
+For iteration 3, their were new features added to the Login page.
 
 ## Big User Story Supported
 * Boundaries
@@ -13,7 +13,7 @@ For iteration 1, their were new features added to the Login page.
 > * As a user I want to see when Caps Lock is on when I am typing the password.
 > * As a user I want to see a loading bar when the next page is loading after I click the "Login" button.
 
-## Features Implemented in Iteration 1
+## Features Implemented in Iteration 3
 * Show password feature
 * Forgot password link
 * Caps Lock detection
